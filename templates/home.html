@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-partition upper-partition">
+                <nav class="nav-menu">
+                    <a href="/" class="nav-link active">Home</a>
+                    <a href="/dashboard" class="nav-link">Dashboard</a>
+                </nav>
+            </div>
+            <div class="sidebar-partition lower-partition">
+                <!-- Additional content can be added here -->
+            </div>
+        </aside>
+        <main class="main-content">
+            <h1>Welcome to Home</h1>
+            <p>This is the home page content.</p>
+        </main>
+    </div>
+</body>
+</html>

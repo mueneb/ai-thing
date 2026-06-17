@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-partition upper-partition">
+                <nav class="nav-menu">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/dashboard" class="nav-link active">Dashboard</a>
+                </nav>
+            </div>
+            <div class="sidebar-partition lower-partition">
+                <!-- Additional content can be added here -->
+            </div>
+        </aside>
+        <main class="main-content">
+            <h1>Dashboard</h1>
+            <div class="dashboard-section">
+                <form action="/dashboard" method="post">
+                    <label for="text-input" class="textarea-label">Enter text to summarize:</label>
+                    <textarea id="text-input" class="text-area" placeholder="Paste or type your text here..."
+                        name="notes"></textarea>
+                    <button type="submit" class="generate-btn">Generate Summary</button>
+                </form>
+                {% if notes %}
+                    <div>You Entered:</div>
+                    <p style="white-space: pre-wrap;">{{notes}}</p>
+                {% endif %}
+
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
