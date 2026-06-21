@@ -27,12 +27,12 @@
                 <form action="/dashboard" method="post">
                     <label for="text-input" class="textarea-label">Enter text to summarize:</label>
                     <textarea id="text-input" class="text-area" placeholder="Paste or type your text here..."
-                        name="notes"></textarea>
+                        name="notes">{{ notes }}</textarea>
                     <button type="submit" class="generate-btn">Generate Summary</button>
                 </form>
-                {% if notes %}
-                    <div>You Entered:</div>
-                    <p style="white-space: pre-wrap;">{{notes}}</p>
+                {% if summary %}
+                    <div>summary :</div>
+                    <p style="white-space: pre-wrap;">{{ summary }}</p>
                 {% endif %}
 
             </div>
